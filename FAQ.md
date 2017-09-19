@@ -8,6 +8,7 @@ Welcome to the PowerShellModulesCentral wiki!
 [What about modules that become obsolete?](#Q4)  
 [Will this ever be finished?](#Q5)  
 [Do I need to update the README.md file?](#Q6)  
+[I don't have any blog posts/videos yet. Should I add the initial information anyway?](#Q7)  
 
 ### Q: There is any limitation regarding the module subject? <a id="Q1"></a>
 A: Hell NO! Please share about any topic! SQL Server, Windows, Security, Azure, etc
@@ -26,3 +27,6 @@ A: If you stop sharing the information yes, it can stop. But the idea is to upda
 
 ### Q: Do I need to update the [README.md](https://github.com/ClaudioESSilva/PowerShellModulesCentral/blob/master/README.md) file? <a id="Q6"></a>
 A: No. Don't bother with README.md file. It will be always updated by me.
+
+### Q: I don't have any blog posts/videos yet. Should I add the initial information anyway? <a id="Q7"></a>
+A: Yes! Add it anyway. Let the world know that is being developed and it will exists
